@@ -20,6 +20,7 @@ body {
 }
 
 h1, h2, h3 {
+  line-height: 1.2;
   margin: 0;
   font-weight: 800;
 }
@@ -28,4 +29,8 @@ img {
   display: block;
   max-width: 100%;
   height: auto;
+}
+
+a {
+  text-decoration: none;
 }
