@@ -5,14 +5,14 @@
   padding-block: 16px;
 }
 
-.header .logo {
-  width: 4.956rem;
-}
-
 @media (width >= 50.625rem) {
   .header {
     padding-block: 24px;
   }
+}
+
+.logo {
+  width: 4.956rem;
 }
 
 @media (width >= 75rem) {
